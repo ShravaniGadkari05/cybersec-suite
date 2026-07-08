@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     YARA_RULES_DIR: str = "/app/yara_rules"
 
     # ── App ───────────────────────────────────────────────────
-    CORS_ORIGINS: str = '["http://localhost:3000","http://localhost:5173"]'
+    CORS_ORIGINS: str = '["http://localhost:3000","http://localhost:5173","https://cybersec-suite.vercel.app"]'
     LOG_LEVEL: str = "INFO"
     REPORTS_DIR: str = "/app/reports"
     SCAN_RESULTS_DIR: str = "/app/scan_results"
